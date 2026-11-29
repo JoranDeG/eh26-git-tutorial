@@ -57,7 +57,7 @@ Your link should look like `https://github.com/YOUR-USERNAME/eh26-git-tutorial.g
 For example, the link is `https://github.com/ateucher/eh26-git-tutorial.git`.
 Note that it includes your github username in the repo link.
 
-![](img/git-clone-gui.png)
+<img src="img/git-clone-gui.png" alt="" width="700">
 
 Alternatively, you can use the terminal (command line).
 Navigate to the "File" menu, choose "New" and then "Terminal" or click on the "terminal" button in the JupyterLab Launcher:
@@ -155,7 +155,7 @@ You will need to set this up with your Personal Access Token (PAT), explained ne
 When you see the following screenshot, Git is asking for you to input your credentials.
 (Note: you see this screenshot when you have committed work to push to GitHub.com, as detailed above).
 
-![](img/jupyterhub-git-push-credentials-prompt.png)
+<img src="img/jupyterhub-git-push-credentials-prompt.png" alt="" width="400">
 
 The git extension in the Hub is prompting you to enter your github.com credentials.
 Enter your github.com username and a Personal Access Token (PAT); **DO NOT** use your password.
@@ -179,7 +179,7 @@ If you use a password manager it's a good idea to save it there.
 
 Once you generate the token, copy it and paste in the Hub window that prompted you to enter the "Personal Access Token".
 
-![](img/paste-token-hub.png)
+<img src="img/paste-token-hub.png" alt="" width="400">
 
 Git will show a message at the bottom right telling that the changes were "Successfully pushed".
 Also, you will see that the "cloud icon with an up arrow" no longer has an orange dot, indicating that there are no more committed changes to push to the remote (github.com).
@@ -232,5 +232,4 @@ If you are working outside of your folder, make sure you communicate with your t
 One important thing to remember is to use `git pull` (or click the little cloud button with a downward-facing arrow) often.
 You should do this each time you sit down to work, and definitely before each time you push.
 This ensures that you have pulled locally any work that the rest of your team has pushed.
-
-![](img/git-pull-jupyterhub-button.png)
+<img src="img/git-pull-jupyterhub-button.png" alt="" width="400">
