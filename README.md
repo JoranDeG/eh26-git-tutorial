@@ -1,4 +1,4 @@
-# eh26-git-tutorial
+# ESA EarthCODE Hackathon 2026: Git & GitHub Tutorial
 
 A repository to help learn and teach Git and GitHub in the JupyterHub at ESA EarthCODE Hackathon
 
@@ -88,8 +88,7 @@ Then, create a new file using the text editor in your 2i2c JupyterHub (`File >> 
 Add some text to this file, for example: `A test file`.
 Save this file and rename it to `test.txt`.
 
-<!-- make -->
-![](img/JupyterHub-Tracking-NewFile.png)
+![](img/jupyterhub-newfile-untracked.png)
 
 ### Step 3.2. Configure Git (`git config`)
 
@@ -107,8 +106,7 @@ Click the git icon in the left panel.
 You can see that the newly added file is in the "Untracked" section.
 You can click the `+` icon next to the file name to let `git` track this file for changes.
 
-<!-- make -->
-![](img/JupyterHub-Tracking-GitAdd.png)
+![](img/jupyterhub-newfile-add.png)
 
 ### Step 3.4. Commit the changes to the new file (`git commit`)
 
@@ -125,8 +123,8 @@ Now, click the blue "COMMIT" button to commit this change.
 > [!NOTE]
 > Each commit you make is tagged with your email address and stored in the project's git history.
 > This means that the history of changes to your files is recorded, and you can look back to see who made what changes, and when.
-<!-- make -->
-![](img/JupyterHub-Tracking-GitCommit.png)
+
+![](img/jupyterhub-newfile-commit.png)
 
 ### Step 3.5. Transmit committed changes to your github (`git push`)
 
@@ -146,7 +144,6 @@ git config --global credential.helper store
 
 To push to github, click the cloud button with an up arrow (circled in red in the picture).
 
-<!-- fix -->
 ![](img/git-push-ready.png)
 
 When you push for the first time, it will ask that you input your credentials.
@@ -156,19 +153,24 @@ You will need to set this up with your Personal Access Token (PAT), explained ne
 
 When you see the following screenshot, Git is asking for you to input your credentials.
 (Note: you see this screenshot when you have committed work to push to GitHub.com, as detailed above).
-<!-- make -->
-![](img/JupyterHub-Tracking-Credentials-Prompt.png)
+
+![](img/jupyterhub-git-push-credentials-prompt.png)
 
 The git extension in the Hub is prompting you to enter your github.com credentials.
 Enter your github.com username and a Personal Access Token (PAT); **DO NOT** use your password.
 
 To create a PAT, visit **<https://github.com/settings/tokens/new>** (click your profile picture > Settings > Developer Settings > Personal Access Tokens > Generate New Token > Generate New Token (Classic)).
+
+![](img/github-new-classic-token.png)
+
 Create a new token and specify its validity.
 For the hackathon, a token to use inside the JupyterHub is probably best set to expire after 30 days.
 
 Choose "repo" under **Select scopes** - this will give permission for this token to allow pushing content to your repos.
 
-![](img/github-token-scopes.png) Click "Generate Token" and copy the token to your clipboard.
+![](img/github-token-scopes.png)
+
+Click "Generate Token" and copy the token to your clipboard.
 If you use a password manager it's a good idea to save it there.
 
 > [!IMPORTANT]
@@ -230,5 +232,4 @@ One important thing to remember is to use `git pull` (or click the little cloud 
 You should do this each time you sit down to work, and definitely before each time you push.
 This ensures that you have pulled locally any work that the rest of your team has pushed.
 
-<!-- fix -->
-![](img/git-push-jupyterhub-button.png)
+![](img/git-pull-jupyterhub-button.png)
