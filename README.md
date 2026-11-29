@@ -2,6 +2,8 @@
 
 A repository to help learn and teach Git and GitHub in the JupyterHub at ESA EarthCODE Hackathon
 
+*This tutorial is modified from the [2021 NASA-Openscapes Cloud Hackathon](https://nasa-openscapes.github.io/2021-Cloud-Hackathon/tutorials/00_Setup.html)*
+
 ## Git and GitHub
 
 [Git](https://git-scm.com/) is a popular version control system that is the foundation of most open source software development.
@@ -22,7 +24,7 @@ Follow the instructions in the [JupyterHub Resources](https://esa-earthcode.gith
 
 ## Step 1. Fork the Git Tutorial GitHub repository
 
-"How do I get the tutorial repository into the Hub?".
+"How do I get the tutorial repository into the Hub?"
 There are 2 steps.
 The first is from GitHub.com to *fork* the tutorial repository so that there is a connected copy in *your user account* that you can edit and push changes that won't affect the esa-earthcode-hackathon copy.
 
@@ -36,7 +38,7 @@ You can keep the name, and make sure it is being added to your own personal GitH
 
 ![](img/git-fork-2.png)
 
-## Step 2. Clone the Hackathon Tutorials GitHub repository
+## Step 2. Clone the Git Tutorial GitHub repository
 
 Now we'll *clone* the GitHub repository into our home directory in the JupyterHub, using a git extension.
 Go to your github account, and navigate to the repository that you just created by forking from the esa-earthcode-hackathon repository.
@@ -51,8 +53,8 @@ Then, paste the repository link of the forked repository that you copied from yo
 Then click the blue "CLONE" button.
 It will take a few moments to clone the repository into your Hub.
 
-Your link should look like `https://github.com/YOUR-USERNAME/eh26-git-tutorial`.
-For example, the link is `https://github.com/ateucher/eh26-git-tutorial`.
+Your link should look like `https://github.com/YOUR-USERNAME/eh26-git-tutorial.git`.
+For example, the link is `https://github.com/ateucher/eh26-git-tutorial.git`.
 Note that it includes your github username in the repo link.
 
 ![](img/git-clone-gui.png)
@@ -73,7 +75,6 @@ git clone https://github.com/YOUR_USERNAME/eh26-git-tutorial.git
 ```
 
 Once the repository is cloned, you will see a new directory in the "File Browser" panel on the left named "eh26-git-tutorial".
-In this directory, you have all hackathon material including the tutorials and this book to follow along during other Tutorials.
 You are all set.
 
 ## Step 3. Tracking changes
