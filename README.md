@@ -84,7 +84,7 @@ In this step, we will provide an overview of how to use git using the graphical 
 ### Step 3.1. Create a new file
 
 Let's create a new file: In the left panel on your Hub, click on the "directory" icon and then double click on "eh26-git-tutorial" directory.
-Then, create a new file using the text editor in your 2i2c JupyterHub (`File >> New >> Text File`).
+Then, create a new file using the text editor in your JupyterHub (`File >> New >> Text File`).
 Add some text to this file, for example: `A test file`.
 Save this file and rename it to `test.txt`.
 
